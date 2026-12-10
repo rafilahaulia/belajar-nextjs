@@ -3,6 +3,11 @@ import { Suspense } from "react";
 import { sql } from "./../../lib/db";
 import Link from "next/link";
 
+export const metadata = {
+    title: "Catatan",
+    description: "Aplikasi catatan sederhana dengan Next.js dan Neon",
+};
+
 async function tambah(formData: FormData) {
     "use server";
     const isi = formData.get("isi") as string;
