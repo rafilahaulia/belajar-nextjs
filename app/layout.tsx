@@ -17,6 +17,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                         borderBottom: "1px solid #ccc",
                     }}>
                     <Link href='/'>Beranda</Link>
+                    <Link href='/catatan'>Catatan</Link>
                     <Link href='/postingan'>Postingan</Link>
                     <Link href='/kontak'>Kontak</Link>
                 </nav>
